@@ -1,0 +1,106 @@
+.fordform {
+    display: block;
+    width: 300px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    height: 26px;
+    margin: 8px auto;
+    font-size: 13px;
+    padding: 5px;
+}
+
+select.fordform {
+    width: 310px;
+    height: 36px;
+    color: #807d7d;
+    margin: 8px; 
+    box-sizing: border-box;
+}
+
+input:focus-visible {
+    outline: none;
+}
+
+select:focus-visible {
+    outline: none;
+}
+
+main div {
+    display: inline-block;
+    vertical-align: top;
+    text-align: left;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.forms {
+    display: block;
+    text-align: center;
+}
+
+h2 {
+    text-align: left;
+    font-weight: 800;
+}
+
+button {
+    width: 200px; 
+    height: 40px;
+    margin: 10px auto; 
+    float: none; 
+    display: block; 
+    margin-right: 8px;
+    margin-left: 36%;
+    float: right;
+    margin-top: 10px;
+}
+
+.titulo {
+    margin-left: 8px;
+}
+
+.mensagem-lgpd {
+  margin: 15px auto 0 auto; 
+  text-align: justify;
+  font-size: 14.1px;
+  width: 310px;
+}
+
+.lgpd-checkboxes {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  width: 310px; 
+  margin: 0 auto;
+}
+
+#termos,
+#novidades {
+  transform: scale(1.2);
+  margin-right: 5px;
+}
+
+label {
+  font-size: 14.1px;
+}
+
+input[type="checkbox"] {
+  cursor: pointer;
+  margin-left: 0.1rem;
+}
+
+#enviarBtn:disabled {
+  background-color: #ccc;
+  color: #666;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+#enviarBtn:not(:disabled) {
+  background-color: #0057ff;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
